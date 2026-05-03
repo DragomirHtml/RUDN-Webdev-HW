@@ -1,0 +1,67 @@
+.header {
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 370px;
+  height: 82px;
+  background-color: transparent;
+  z-index: 10;
+}
+
+.logo {
+  font-family: var(--21px-medium-font-family);
+  font-weight: var(--21px-medium-font-weight);
+  font-size: var(--21px-medium-font-size);
+  color: white;
+  white-space: nowrap;
+}
+
+.addressEmail {
+  display: flex;
+  align-items: center;
+  gap: 59px;
+}
+
+.icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 3px 0;
+}
+
+.addressText {
+  font-family: var(--12-regular-font-family);
+  font-weight: var(--12-regular-font-weight);
+  font-size: var(--12-regular-font-size);
+  color: white;
+  line-height: 150%;
+}
+
+.phone {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.phoneNumberMain {
+  font-family: "Montserrat", Helvetica;
+  font-weight: 700;
+  color: white;
+  font-size: 20px;
+  line-height: 30.4px;
+  white-space: nowrap;
+}
+
+.phoneNumberSchedule {
+  font-family: "Montserrat", Helvetica;
+  font-weight: 400;
+  color: white;
+  font-size: 13px;
+  line-height: 19.5px;
+  white-space: nowrap;
+}

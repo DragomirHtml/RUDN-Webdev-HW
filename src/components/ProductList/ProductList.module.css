@@ -1,0 +1,30 @@
+.productList {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 60px 0;
+}
+
+.headingWrapper {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.heading {
+  font-family: "Montserrat", Helvetica;
+  font-weight: 500;
+  font-size: 48px;
+  line-height: 60px;
+  letter-spacing: -1px;
+  color: #2e363e;
+}
+
+.productGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1180px;
+  margin: 0 auto;
+}

@@ -1,0 +1,51 @@
+.hero {
+  background-image: url('/src/img/bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 180px 370px;
+  color: white;
+  min-height: 100vh;
+}
+
+.content {
+  max-width: 580px;
+}
+
+.badge {
+  background: rgba(255,255,255,0.2);
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 5px;
+  font-size: 12px;
+  margin-bottom: 24px;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+
+.description {
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 32px;
+}
+
+.catalogBtn {
+  background: #fed84c;
+  border: none;
+  padding: 16px 32px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.variants {
+  font-size: 14px;
+  opacity: 0.8;
+}
